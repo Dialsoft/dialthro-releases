@@ -1,4 +1,4 @@
-DIALTHRO  Rogue of Thrones for The Major BBS v10          Install Guide  v0.1
+DIALTHRO  Rogue of Thrones for The Major BBS v10          Install Guide  v0.2
 ==============================================================================
 
 A multiplayer maze game in ANSI.  Everybody plays in the same maze.
@@ -9,9 +9,15 @@ WHAT YOU NEED
 - Nothing else.  DIALTHRO installs no runtimes and no registry entries.
 - Callers need ANSI turned on (any ANSI-BBS terminal; RIP terminals too).
 
+UPGRADING FROM v0.1
+Do the same as below, over the old version.  Characters, the realm and the
+settings made on the setup screens are kept.  DIALTHRO.MSG is replaced, so
+options you changed with CNF must be set again (the installer keeps your old
+file in DIALTHRO\BACKUP).
+
 OPTION A: INSTALLER (easiest)
 1. Shut the BBS down completely.
-2. Double-click DIALTHRO-v0.1-Setup.exe.
+2. Double-click DIALTHRO-v0.2-Setup.exe.
    Windows may say "Windows protected your PC" because the file is new
    and unsigned: click "More info", then "Run anyway".
 3. Check the folder (C:\BBSV10) and click Install.  The installer will
@@ -20,7 +26,7 @@ OPTION A: INSTALLER (easiest)
 
 OPTION B: ZIP
 1. Shut the BBS down completely.
-2. Unzip DIALTHRO-v0.1.zip into C:\BBSV10, keeping folders.
+2. Unzip DIALTHRO-v0.2.zip into C:\BBSV10, keeping folders.
 3. Add the game to a menu (see below) and start the BBS.
 
 ADD IT TO A MENU
@@ -49,13 +55,29 @@ line: it always says what can be done where you are standing.
     F  shoot             SPACE  your power      E  use stairs, chests...
     T  talk nearby       G  talk to everybody   V  see through your eyes
     I  pack              M  map                 Q  leave
+    N  sound             $  give gold           C  colors, effects, sound
+
+MUSIC AND SOUND
+The game asks each terminal what it can play and sends nothing until it
+answers.  DialComm and current versions of SyncTERM play everything; older
+SyncTERMs play the melody as ANSI music.  Other terminals that play ANSI
+music don't answer the question: press C in the maze (or V on the title
+screen), then 5 to choose a player and 6 to hear a test.  If letters appear
+on the screen, choose another player.  Music takes about 1 to 2 KB a second.
+
+GOLD
+Every Moth Market has a vault (D and W).  $ gives gold to the person next to
+you.  P, a name and $ puts a bounty on that head.  "Gold per BBS credit" on
+setup screen 2 lets players buy gold with their paid BBS credits (free credits
+don't count).  It is 0 (not for sale) as delivered, and gold can't be turned
+back into credits.
 
 SYSOP SETTINGS
 On the title screen, holders of the CFGKEY key (default SYSOP) have:
     1  The maze: levels, monsters, torches, the Long Dark, the throne
     2  Players and talk: how far local chat reaches, who may fight whom,
-       oaths, what death costs
-    3  Look and access: title, key to play, limits, colors, speed
+       oaths, what death costs, the vault, gifts, bounties
+    3  Look and access: title, key to play, limits, colors, speed, sound
     0  Begin a new realm (empties the throne, legends and chronicle)
 Changes are kept in DIALTHRO\DIALTHRO.CFG and work at once; nobody has to
 leave the game.  Changing the number of levels builds a new maze and puts
@@ -71,6 +93,9 @@ IF SOMETHING IS WRONG
 - A caller sees broken colors: V on the title screen, then 1, for 16 colors.
 - A caller has a slow line: V on the title screen, then 2, for fewer
   effects.
+- No music: press C in the maze.  It says whether a sound player was found.
+- Letters or numbers appear with the music: N turns sound off; C, then 5,
+  chooses another player.
 
 UNINSTALL
 Run C:\BBSV10\DIALTHRO\DIALTHRO-Uninstall.exe with the BBS shut down, or
@@ -78,11 +103,12 @@ delete the files listed above.  Remove the menu page.
 
 SOURCES
 The Major BBS v10 module SDK and Developer's Guide; MBBSEmu (MSG numbering);
-ECMA-48 (ANSI), xterm's 256 colors, code page 437; Marsaglia's xorshift;
+SyncTERM's CTerm manual (sound); ECMA-48 (ANSI), xterm's 256 colors, code page
+437; Marsaglia's xorshift;
 Bayer's dithering; Amanatides and Woo's ray traversal; Bergstrom's
 shadowcasting; Nystrom's rooms and mazes; CRC-32 from RFC 1952.
 
 CREDITS
 Rogue of Thrones (DIALTHRO) by Marc (Dialsoft) - idea, design and testing -
-and Claude (Anthropic AI) - code, art, builds and tests.  The houses,
+and Claude (Anthropic AI) - code, art, music, builds and tests.  The houses,
 creatures, places and words are original.
