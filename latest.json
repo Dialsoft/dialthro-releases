@@ -1,14 +1,14 @@
 {
   "name": "DIALTHRO",
   "description": "Rogue of Thrones: a multiplayer maze game in ANSI for The Major BBS v10",
-  "version": "0.1",
-  "tag": "DIALTHRO-v0.1",
+  "version": "0.2",
+  "tag": "DIALTHRO-v0.2",
   "published": "2026-12-25",
-  "setup": "https://github.com/Dialsoft/dialthro-releases/releases/download/DIALTHRO-v0.1/DIALTHRO-v0.1-Setup.exe",
-  "setup_size": 298664,
-  "zip": "https://github.com/Dialsoft/dialthro-releases/releases/download/DIALTHRO-v0.1/DIALTHRO-v0.1.zip",
-  "zip_size": 149303,
-  "release": "https://github.com/Dialsoft/dialthro-releases/releases/tag/DIALTHRO-v0.1",
+  "setup": "https://github.com/Dialsoft/dialthro-releases/releases/download/DIALTHRO-v0.2/DIALTHRO-v0.2-Setup.exe",
+  "setup_size": 313676,
+  "zip": "https://github.com/Dialsoft/dialthro-releases/releases/download/DIALTHRO-v0.2/DIALTHRO-v0.2.zip",
+  "zip_size": 164006,
+  "release": "https://github.com/Dialsoft/dialthro-releases/releases/tag/DIALTHRO-v0.2",
   "notes": "https://raw.githubusercontent.com/Dialsoft/dialthro-releases/main/RELEASE_NOTES.md",
   "install": "https://raw.githubusercontent.com/Dialsoft/dialthro-releases/main/INSTALL.TXT"
 }
