@@ -1,0 +1,88 @@
+DIALTHRO  Rogue of Thrones for The Major BBS v10          Install Guide  v0.1
+==============================================================================
+
+A multiplayer maze game in ANSI.  Everybody plays in the same maze.
+By Marc (Dialsoft) and Claude (Anthropic AI).
+
+WHAT YOU NEED
+- The Major BBS v10 (default folder C:\BBSV10).
+- Nothing else.  DIALTHRO installs no runtimes and no registry entries.
+- Callers need ANSI turned on (any ANSI-BBS terminal; RIP terminals too).
+
+OPTION A: INSTALLER (easiest)
+1. Shut the BBS down completely.
+2. Double-click DIALTHRO-v0.1-Setup.exe.
+   Windows may say "Windows protected your PC" because the file is new
+   and unsigned: click "More info", then "Run anyway".
+3. Check the folder (C:\BBSV10) and click Install.  The installer will
+   not continue while the BBS is running.
+4. Add the game to a menu (see below) and start the BBS.
+
+OPTION B: ZIP
+1. Shut the BBS down completely.
+2. Unzip DIALTHRO-v0.1.zip into C:\BBSV10, keeping folders.
+3. Add the game to a menu (see below) and start the BBS.
+
+ADD IT TO A MENU
+The BBS only loads a module while a Menu Tree page uses it.  Add a module
+page for "Rogue of Thrones" (for example under your games menu).  The audit
+trail shows DIALTHRO LOADED at startup.
+
+WHAT GETS INSTALLED
+In C:\BBSV10 (the BBS only looks for modules here):
+    DIALTHRO.DLL   the game
+    DIALTHRO.MDF   module definition
+    DIALTHRO.MSG   options and text (the BBS builds DIALTHRO.MCV from it)
+In C:\BBSV10\DIALTHRO:
+    DIALTHRO.TXT   this guide        DIALTHRO.RLN  release notes
+    DIALTHRO-Uninstall.exe           uninstaller (installer version only)
+Created by the game (in C:\BBSV10\DIALTHRO):
+    DIALTHRO.DAT   characters        DIALTHRO.WLD  throne, legends, chronicle
+    DIALTHRO.CFG   settings          DIALTHRO.LOG  visits, only if turned on
+
+FIRST LOOK
+Press any key to skip the opening picture.  ENTER picks a house and a
+calling and takes you in.  Press ? in the maze for help, and read the bottom
+line: it always says what can be done where you are standing.
+
+    Arrows, WASD, 1-9  walk, and strike what you walk into
+    F  shoot             SPACE  your power      E  use stairs, chests...
+    T  talk nearby       G  talk to everybody   V  see through your eyes
+    I  pack              M  map                 Q  leave
+
+SYSOP SETTINGS
+On the title screen, holders of the CFGKEY key (default SYSOP) have:
+    1  The maze: levels, monsters, torches, the Long Dark, the throne
+    2  Players and talk: how far local chat reaches, who may fight whom,
+       oaths, what death costs
+    3  Look and access: title, key to play, limits, colors, speed
+    0  Begin a new realm (empties the throne, legends and chronicle)
+Changes are kept in DIALTHRO\DIALTHRO.CFG and work at once; nobody has to
+leave the game.  Changing the number of levels builds a new maze and puts
+everybody back on level 1.  The same settings, with an explanation of each,
+are in DIALTHRO.MSG (CNF, "DIALTHRO Rogue of Thrones" pages).  Set "Let the
+setup screens override these?" to NO to use only the CNF values.
+
+IF SOMETHING IS WRONG
+- DIALTHRO OLD DIALTHRO.MSG in the audit trail: a DIALTHRO.MSG from another
+  version is in the BBS folder.  Install the one from this release.
+- DIALTHRO REALM DAMAGED: the realm file could not be read.  It was renamed
+  DIALTHRO.WLD.BAD and a new realm began.  Characters are not touched.
+- A caller sees broken colors: V on the title screen, then 1, for 16 colors.
+- A caller has a slow line: V on the title screen, then 2, for fewer
+  effects.
+
+UNINSTALL
+Run C:\BBSV10\DIALTHRO\DIALTHRO-Uninstall.exe with the BBS shut down, or
+delete the files listed above.  Remove the menu page.
+
+SOURCES
+The Major BBS v10 module SDK and Developer's Guide; MBBSEmu (MSG numbering);
+ECMA-48 (ANSI), xterm's 256 colors, code page 437; Marsaglia's xorshift;
+Bayer's dithering; Amanatides and Woo's ray traversal; Bergstrom's
+shadowcasting; Nystrom's rooms and mazes; CRC-32 from RFC 1952.
+
+CREDITS
+Rogue of Thrones (DIALTHRO) by Marc (Dialsoft) - idea, design and testing -
+and Claude (Anthropic AI) - code, art, builds and tests.  The houses,
+creatures, places and words are original.

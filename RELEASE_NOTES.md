@@ -1,0 +1,69 @@
+# DIALTHRO release notes
+
+> Rogue of Thrones: a multiplayer maze game in ANSI for The Major BBS v10
+>
+> By Marc (Dialsoft) and Claude (Anthropic AI).
+
+Newest first. Each `## vX.Y` section becomes a GitHub release (zip and
+Setup.exe) and is shipped in the package as DIALTHRO\DIALTHRO.RLN.
+
+## v0.1 (2026-12-25) First release
+
+> Everybody plays in the same maze at the same time
+
+The game
+- One shared world in real time: up to 64 callers walk, fight, talk and
+  betray each other in the same mazes. Keys act at once, no ENTER.
+- Four regions and a throne room, 9 levels as delivered (5 to 17 by
+  setting), with new mazes, treasure and creatures every time. Walls move
+  while you are inside, and nobody is ever cut off.
+- Six houses with their own banner, words and gift; four callings, each
+  with a power of its own; 40 character levels.
+- 24 creatures, five of them masters who seal the way down.
+- 14 weapons (six named blades), 8 armors, 8 charms, 8 potions and 8
+  scrolls whose looks mean something else on every board.
+- Torches burn down. When the Long Dark falls they shrink, the dead rise
+  and every kill counts double.
+- Oaths: sworn friends share what they win and can't hurt each other, until
+  one of them breaks the oath, strikes three times as hard and is marked
+  OATHBREAKER in front of the whole realm.
+- The Hollow Throne: kill the king, hold the throne, wear the crown, tax
+  everybody's gold and post a decree on the title screen.
+- Hall of Legends, influence of the six houses, and a Chronicle of deeds.
+
+Talking
+- Local chat (T) reaches everyone within 60 feet, with the distance shown
+  and speech bubbles over people's heads. A little farther off they hear
+  only scraps. The distance is a setting.
+- Global chat (G) reaches the whole realm and the title screen.
+- Read back what was said (H); see who plays and mute people (P).
+
+The picture
+- Light and shadow, flickering torches, water, lava, fire, snow, spells
+  that light up the walls, and numbers that float up from every blow.
+- V switches to a first-person view through your own eyes, drawn in ANSI.
+- Nine transitions, a fall down a stone shaft between levels, a scene for
+  every region, a coronation, and a title under a black sun.
+- Works on any 16-color ANSI terminal; 256 colors for terminals that have
+  them. Callers choose colors, effects and view, and it is remembered.
+- Only what changes is sent, never more than the caller's line can take.
+
+For the sysop
+- 48 settings on three setup screens inside the game (keys 1, 2 and 3 on
+  the title screen). Changes work at once, also for people in the maze.
+- 0 on the title screen begins a new realm.
+
+Safety
+- Every setting and every loaded character is range-checked. The realm file
+  is written through a temporary file and checked with a CRC; a damaged one
+  is set aside as DIALTHRO.WLD.BAD.
+- A DIALTHRO.MSG from another version turns the game off with an audit
+  trail note instead of reading wrong settings.
+- Hanging up saves the character and gives the line back clean.
+
+Testing
+- Every build first runs the test suite: 8.8 million checks on the rules
+  with bots pressing everything, 1,311 screen updates replayed on an
+  independent terminal, and the real module on a stand-in BBS with eight
+  callers.
+- Not yet run on a live board.
